@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkproblem_solving)?globalThis.webpackChunkproblem_solving:globalThis.webpackChunkproblem_solving=[]).push([[7156],{4814(l){l.exports=JSON.parse('{"metadata":{"permalink":"/problem-solving/blog","page":1,"postsPerPage":10,"totalPages":1,"totalCount":0,"blogDescription":"Blog","blogTitle":"Blog"}}')}}]);
