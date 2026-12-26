@@ -21,3 +21,32 @@
   align-items: center;
   justify-content: center;
 }
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+
+.tableWrapper {
+  overflow-x: auto;
+}
+
+.problemTable {
+  display: table;
+  width: 100%;
+}
+
+.problemTable td:nth-child(3) {
+  white-space: nowrap;
+}
+
+.topics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.75rem;
+  font-size: 0.85rem;
+}

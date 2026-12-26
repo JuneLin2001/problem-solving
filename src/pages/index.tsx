@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import useDocusaurusContext from "@docusaurus/useDocusaurusContext";
 import Layout from "@theme/Layout";
 import { HomepageHeader } from "../components/HomepageHeader";
+import { ProblemList } from "../components/ProblemList";
 
 export default function Home(): ReactNode {
   const { siteConfig } = useDocusaurusContext();
@@ -12,7 +13,7 @@ export default function Home(): ReactNode {
     >
       <HomepageHeader />
       <main>
-        <h2 className="text--center padding-top--md ">刷題記錄</h2>
+        <ProblemList />
       </main>
     </Layout>
   );

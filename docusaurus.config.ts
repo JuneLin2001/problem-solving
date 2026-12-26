@@ -19,6 +19,7 @@ const config: Config = {
       onBrokenMarkdownLinks: "warn",
     },
   },
+  plugins: ["./plugins/problem-list.ts"],
   presets: [
     [
       "classic",
