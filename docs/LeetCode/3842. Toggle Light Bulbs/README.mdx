@@ -1,0 +1,56 @@
+---
+title: 3842. Toggle Light Bulbs
+description: You are given an array bulbs of integers between 1 and 100. There are 100 light bulbs, all switched off initially. Toggle each bulbs[i] and return the list of bulbs that are on in the end, sorted in ascending order.
+keywords: [LeetCode, 3842. Toggle Light Bulbs, Easy, Array, Hash Table, Sorting, Simulation]
+tags: [LeetCode, Easy, Array, Hash Table, Sorting, Simulation]
+---
+
+# [{frontMatter.title}](https://leetcode.com/problems/toggle-light-bulbs)
+
+import Tabs from "@theme/Tabs";
+import TabItem from "@theme/TabItem";
+import CodeBlock from "@theme/CodeBlock";
+import DifficultyBadge from "@site/src/components/Badges/DifficultyBadge";
+import Solution from "!!raw-loader!./solution.js";
+import Description from "./_Description.md";
+import Examples from "./_Examples.md";
+
+<DifficultyBadge difficulty="Easy" />
+<Tabs>
+  <TabItem value="description" label="題目描述" default>
+    <details open>
+      <summary>Description</summary>
+        <Description />
+        <Examples />
+    </details>
+  </TabItem>
+
+  <TabItem value="solution" label="解答">
+   ## Solution
+    <CodeBlock language="js">{Solution}</CodeBlock>
+  </TabItem>
+</Tabs>
+
+## 解題思路
+
+用 `Set` 記錄目前亮著的燈泡，遇到已經在 `Set` 裡的就關掉（刪除），不在的就打開（加入），最後再由小到大排序。
+
+```js
+var toggleLightBulbs = function (bulbs) {
+  const result = new Set(); // 記錄目前亮著的燈泡
+  for (let i = 0; i < bulbs.length; i++) {
+    const current = bulbs[i];
+    if (result.has(current)) {
+      result.delete(current); // 已經亮著，關掉
+    } else {
+      result.add(current); // 還沒亮，打開
+    }
+  }
+
+  return [...result].sort((a, b) => a - b); // sort 預設會用字串排序，所以要自己帶比較函式
+};
+```
+
+## 心得
+
+在聖誕節時候寫這題滿應景ㄉ
